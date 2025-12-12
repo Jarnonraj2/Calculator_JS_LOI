@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="calculator">
+        <h1>Calculator</h1>
+        <div class="display-container">
+            <div id="calculation" class="calculation-display"></div>
+            <input type="text" id="myInput" placeholder="0" readonly>
+        </div>
+        
+        <div class="buttons">
+            <button class="number" data-number="7">7</button>
+            <button class="number" data-number="8">8</button>
+            <button class="number" data-number="9">9</button>
+            <button class="operator" data-operator="/">÷</button>
+            
+            <button class="number" data-number="4">4</button>
+            <button class="number" data-number="5">5</button>
+            <button class="number" data-number="6">6</button>
+            <button class="operator" data-operator="*">×</button>
+            
+            <button class="number" data-number="1">1</button>
+            <button class="number" data-number="2">2</button>
+            <button class="number" data-number="3">3</button>
+            <button class="operator" data-operator="-">-</button>
+            
+            <button class="number zero" data-number="0">0</button>
+            <button class="decimal" data-decimal=".">.</button>
+            <button class="equals">=</button>
+            <button class="operator" data-operator="+">+</button>
+            
+            <button class="clear">C</button>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>

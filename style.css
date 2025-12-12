@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Calculator container */
+.calculator {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    padding: 30px;
+    max-width: 400px;
+    width: 100%;
+}
+
+.calculator h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.display-container {
+    background: #f9f9f9;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    padding: 10px;
+    min-height: 100px;
+}
+
+.calculation-display {
+    min-height: 30px;
+    padding: 5px 10px;
+    font-size: 18px;
+    text-align: right;
+    color: #666;
+    font-weight: 400;
+    word-wrap: break-word;
+}
+
+#myInput {
+    width: 100%;
+    padding: 10px;
+    font-size: 36px;
+    text-align: right;
+    border: none;
+    background: transparent;
+    color: #333;
+    font-weight: 500;
+    outline: none;
+}
+
+#myInput::placeholder {
+    color: #999;
+}
+
+/* Button grid layout */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    padding: 20px;
+    font-size: 24px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-weight: 600;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Number buttons */
+.number {
+    background: #f0f0f0;
+    color: #333;
+}
+
+.number:hover {
+    background: #e0e0e0;
+}
+
+/* Operator buttons */
+.operator {
+    background: #667eea;
+    color: white;
+}
+
+.operator:hover {
+    background: #5568d3;
+}
+
+/* Decimal button */
+.decimal {
+    background: #f0f0f0;
+    color: #333;
+}
+
+.decimal:hover {
+    background: #e0e0e0;
+}
+
+/* Equals button */
+.equals {
+    background: #48bb78;
+    color: white;
+}
+
+.equals:hover {
+    background: #38a169;
+}
+
+/* Clear button */
+.clear {
+    grid-column: 1 / -1;
+    background: #f56565;
+    color: white;
+}
+
+.clear:hover {
+    background: #e53e3e;
+}
+
+/* Responsive design */
+@media (max-width: 480px) {
+    .calculator {
+        padding: 20px;
+    }
+    
+    #myInput {
+        font-size: 28px;
+        padding: 15px;
+    }
+    
+    button {
+        padding: 15px;
+        font-size: 20px;
+    }
+}
